@@ -1,0 +1,7 @@
+{
+  "name": "Éclat & Pureté - Luxury Jewelry Showcase",
+  "description": "A high-end, minimalist jewelry exhibition platform featuring refined storytelling, premium aesthetics, and AI-powered product insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
